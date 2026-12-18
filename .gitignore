@@ -1,0 +1,20 @@
+# 构建与产物
+build/
+cmake-build-*/
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE
+.idea/
+.vscode/
+*.uvguix.*
+
+# CubeMX
+.mxproject
+
+# CMSIS 里占体积但编译用不到的预编译库与示例
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/DSP/Examples/
+Drivers/CMSIS/DSP/Testing/
